@@ -1,38 +1,87 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PulsePlay Privacy Policy</title>
-<style>
-  :root { --bg:#fbfbfc; --fg:#1b1d22; --muted:#5b606a; --accent:#6f7d1f; --card:#f0f1f4; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#1a1d24; --fg:#eceef2; --muted:#a3a8b3; --accent:#d4e157; --card:#25282f; }
-  }
-  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
-  main { max-width:720px; margin:0 auto; padding:40px 20px 80px; }
-  h1 { font-size:2rem; margin:0 0 4px; }
-  h2 { font-size:1.15rem; margin:32px 0 8px; color:var(--accent); }
-  p, li { color:var(--fg); }
-  .meta { color:var(--muted); margin-bottom:24px; }
-  .card { background:var(--card); border-radius:14px; padding:16px 18px; }
-  a { color:var(--accent); }
-  table { width:100%; border-collapse:collapse; }
-  td, th { text-align:left; padding:8px 10px; border-bottom:1px solid rgba(128,128,128,.25); vertical-align:top; }
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulsePlay Privacy Policy</title>
+  <link rel="icon" href="/assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --teal: #4D8B82;
+      --teal-deep: #3E7369;
+      --mist: #DBE8E6;
+      --navy: #1F2B3E;
+      --ink-soft: #4A5566;
+      --line: #D5DDE3;
+      --white: #FFFFFF;
+      --display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+      --body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--mist); color: var(--navy); font: 17px/1.65 var(--body); }
+    a { color: var(--teal-deep); }
+    a:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; border-radius: 6px; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+    .bar { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; }
+    .brand { display: flex; align-items: center; gap: 10px; color: var(--navy); text-decoration: none; font: 700 20px/1 var(--display); }
+    .brand img { width: 32px; height: 32px; border-radius: 8px; }
+    .bar nav { display: flex; gap: 24px; }
+    .bar nav a { color: var(--ink-soft); text-decoration: none; font-weight: 500; }
+    .bar nav a:hover { color: var(--navy); }
+
+    .doc { background: var(--white); border-top: 8px solid var(--teal); border-radius: 28px; padding: 56px 64px 64px; max-width: 820px; margin: 24px auto 0; }
+    h1 { font: 700 clamp(34px, 5vw, 48px)/1.05 var(--display); letter-spacing: -0.02em; margin: 0 0 12px; }
+    .updated { display: inline-block; background: var(--mist); color: var(--teal-deep); font-size: 14px; font-weight: 600; padding: 4px 12px; border-radius: 999px; margin: 4px 0 28px; }
+    h2 { font: 700 23px/1.25 var(--display); color: var(--teal-deep); margin: 48px 0 12px; padding-top: 28px; border-top: 1px solid var(--line); }
+    p, li { color: var(--ink-soft); }
+    li { margin-bottom: 8px; }
+    ul { padding-left: 22px; }
+    strong { color: var(--navy); }
+    .table-scroll { overflow-x: auto; margin: 20px 0; border-radius: 16px; border: 1px solid var(--teal); }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { text-align: left; padding: 12px 14px; vertical-align: top; border-bottom: 1px solid var(--line); }
+    th { background: var(--teal); color: var(--white); font-weight: 600; }
+    tr:last-child td { border-bottom: 0; }
+    td:first-child { color: var(--navy); font-weight: 500; }
+
+    .summary { background: var(--mist); border-radius: 16px; padding: 16px 20px; color: var(--navy); }
+
+    footer { max-width: 820px; margin: 0 auto; padding: 28px 0 40px; color: var(--ink-soft); font-size: 15px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; }
+    footer a { color: var(--ink-soft); }
+
+    @media (max-width: 820px) {
+      .doc { padding: 32px 22px 40px; border-radius: 22px; margin-top: 8px; }
+      h2 { font-size: 20px; margin-top: 36px; padding-top: 22px; }
+      .bar nav { gap: 14px; font-size: 15px; }
+      .brand { font-size: 18px; }
+      table { font-size: 14px; min-width: 520px; }
+    }
+  </style>
 </head>
 <body>
-<main>
+  <div class="wrap">
+    <header class="bar">
+      <a class="brand" href="/privacy-policy.html"><img src="/assets/icon.png" alt="" />PulsePlay</a>
+      <nav>
+        <a href="https://chukalabs.com/#apps">Get the app</a>
+        <a href="https://chukalabs.com/">Chuka Labs</a>
+      </nav>
+    </header>
+    <main class="doc">
   <h1>PulsePlay Privacy Policy</h1>
-  <div class="meta">Effective 28 October 2026</div>
+  <p class="updated">Effective 28 October 2026</p>
 
-  <div class="card">
+  <div class="summary">
     <strong>Short version:</strong> PulsePlay is a local music player. It does not collect, store on a server,
     sell, or share any personal data. There are no accounts, no ads, and no analytics or tracking.
   </div>
 
   <h2>What the app accesses on your device (Android)</h2>
-  <table>
+  <div class="table-scroll"><table>
     <tr><th>Permission</th><th>Why</th></tr>
     <tr><td>Audio / media files</td><td>To list and play the music already on your device. Your library is read locally and is never uploaded.</td></tr>
     <tr><td>Modify audio files (media management)</td><td>To let you edit a song's title, artist, album or genre, or delete a song, when you ask for it.</td></tr>
@@ -40,15 +89,15 @@
     <tr><td>Microphone (record audio)</td><td>Used only by Android's audio visualizer so the animated bars react to the music the app itself is playing. No audio is recorded, saved, or sent anywhere. The app works if you deny it.</td></tr>
     <tr><td>Audio settings</td><td>To apply the equalizer, bass boost, virtualizer and loudness effects to playback.</td></tr>
     <tr><td>Network access</td><td>Used only when you cast to a nearby device. The app briefly serves the song you chose over your local Wi-Fi network to that device. Nothing is sent to our servers.</td></tr>
-  </table>
+  </table></div>
 
   <h2>What the app accesses on your device (iPhone and iPad)</h2>
-  <table>
+  <div class="table-scroll"><table>
     <tr><th>Access</th><th>Why</th></tr>
     <tr><td>Media &amp; Apple Music (Music library)</td><td>To list and play the songs stored on your device. Your library is read locally and is never uploaded. Streaming-only and DRM-protected tracks are not accessible to the app.</td></tr>
     <tr><td>Files you import</td><td>Audio files you choose in the Files app are copied into the app's own storage so they can be played. They are never uploaded.</td></tr>
     <tr><td>Background audio</td><td>To keep music playing and show lock-screen and Control Center controls.</td></tr>
-  </table>
+  </table></div>
   <p>The iPhone and iPad apps do not use the microphone, location, contacts, or any network connection to our servers, and contain no advertising, analytics or tracking.</p>
 
   <h2>Data stored on your device</h2>
@@ -72,6 +121,11 @@
 
   <h2>Contact</h2>
   <p>Questions? Email <a href="mailto:contact@chukalabs.com">contact@chukalabs.com</a>.</p>
-</main>
+    </main>
+    <footer>
+      <span>&copy; 2026 <a href="https://chukalabs.com/">Chuka Labs</a>. All rights reserved.</span>
+      <span><a href="mailto:contact@chukalabs.com">Contact</a></span>
+    </footer>
+  </div>
 </body>
 </html>
